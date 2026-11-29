@@ -1,32 +1,34 @@
-![MasterHead](https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif)
+# Zain Ul Abideen
 
-<h1 align="center">Hi 👋,  I'm Zain Ul Abideen</h1>
-<h3 align="left">A passionate Software Engineer with a background in Computer Science, currently working full-time in the industry. I’m deeply interested in leveraging the power of data science and software development to build impactful solutions. At the moment, I’m exploring the intersection of these fields to create innovative applications that deliver meaningful insights and enhance user experiences ✨✨.</h3>
+**Software engineer · full-stack, AI and data engineering**
 
-<img align="right" alt="Coding" width="400" src="https://images.squarespace-cdn.com/content/v1/5769fc401b631bab1addb2ab/1541580611624-TE64QGKRJG8SWAIUS7NS/ke17ZwdGBToddI8pDm48kPoswlzjSVMM-SxOp7CV59BZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PI6FXy8c9PWtBlqAVlUS5izpdcIXDZqDYvprRqZ29Pw0o/coding-freak.gif">
+[LinkedIn](https://www.linkedin.com/in/zain-ul-abideen-989574236/) · [zainulabideen1060@gmail.com](mailto:zainulabideen1060@gmail.com)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=zain-mirza-1060&label=Profile%20views&color=0e75b6&style=flat" alt="zain-mirza-1060" /> </p>
+I build production software end to end: web apps and APIs, LLM-powered features, and the data pipelines and cloud infrastructure behind them. I've been writing software since 2019.
+<!-- If you want a years figure here, use professional years, e.g. "N years shipping production systems". -->
 
-- 🔭 Currently working on **CheckMate (My FYP)**
+## What I work on
 
-- 🌱 Learning **Django & Java**
+- **AI applications:** LLM features and agents (OpenAI, Anthropic, MCP servers), speech-to-text, translation and video-dubbing pipelines.
+- **Full-stack products:** React and Next.js frontends in TypeScript; Python (FastAPI, Django) and Node.js backends.
+- **Data and real-time systems:** analytics pipelines, ordered message queues, WebRTC streaming.
+- **Cloud and DevOps:** Docker, Kubernetes on AWS, CI/CD with GitHub Actions.
 
-- 💬 Experienced in **Flutter and Data Science**
+## Stack
 
-- 📫 Reach me at **zainulabideen1060@gmail.com**
+| Area | Tools |
+| --- | --- |
+| Languages | Python, TypeScript, JavaScript, SQL, Dart |
+| Frontend | React, Next.js, Tailwind CSS, Flutter |
+| Backend | FastAPI, Django, Node.js, Express |
+| AI / ML | OpenAI and Anthropic APIs, MCP, TensorFlow, OpenCV |
+| Data | PostgreSQL, MySQL, MongoDB |
+| Cloud | AWS, Docker, Kubernetes, GitHub Actions |
 
-- ⚡ Fun fact **I am a One Piece fan.**
+## Where to start
 
-<h3 align="left">Connect with me on Linked In:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/zain-ul-abideen-989574236/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/zain-ul-abideen-989574236/" height="30" width="40" /></a>
-</p>
+My pinned repositories below are a good overview of what I build.
 
-<h3 align="left">Languages and Tools :</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+## Get in touch
 
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=zain-mirza-1060&show_icons=true&locale=en&layout=compact" alt="zain-mirza-1060" /></p>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=zain-mirza-1060&show_icons=true&locale=en" alt="zain-mirza-1060" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=zain-mirza-1060&" alt="zain-mirza-1060" /></p>
+Open to senior full-stack and AI engineering roles. Email or LinkedIn is the fastest way to reach me.
