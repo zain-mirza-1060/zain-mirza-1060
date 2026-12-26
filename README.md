@@ -5,7 +5,6 @@
 [LinkedIn](https://www.linkedin.com/in/zain-mirza-dev/) · [zain.dev1060@gmail.com](mailto:zain.dev1060@gmail.com)
 
 I build production software end to end: web apps and APIs, LLM-powered features, and the data pipelines and cloud infrastructure behind them. I've been writing software since 2019.
-<!-- If you want a years figure here, use professional years, e.g. "N years shipping production systems". -->
 
 ## What I work on
 
